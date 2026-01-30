@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rose Day 🌹</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="music" src="likhe-jo-khat-tujhe.mp3"></audio>
+
+<button class="music-btn" onclick="playMusic()">🎵</button>
+<button class="mode-btn" onclick="toggleMode()">🌙</button>
+
+<div class="hearts"></div>
+
+<div class="card glow">
+  <h1 class="title">Happy Rose Day 🌹</h1>
+
+  <!-- Her Name -->
+  <div id="herName" class="name-glow">💖 rashumalai babyy 💖</div>
+
+  <img src="rose.png" class="rose" onclick="roseGlow()" alt="Rose">
+
+  <p id="typing"><span class="cursor">|</span></p>
+
+  <div id="countdown">
+    💘 Valentine’s Day in <br>
+    <span id="timer"></span>
+  </div>
+
+  <div class="buttons">
+    <button class="yes heartbeat" onclick="yesClicked()">YES 💖</button>
+    <button class="no" onclick="noClicked()">NO 🙈</button>
+  </div>
+
+  <!-- Signature -->
+  <div id="signature">— apka babyy 🥺🎀</div>
+</div>
+
+<div class="roses"></div>
+<div class="confetti"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
